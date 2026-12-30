@@ -1,0 +1,36 @@
+{
+  "name": "hotel-finder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "setup": "node scripts/download-model.ts",
+    "embed": "node scripts/embed-hotels.ts",
+    "seed": "node --env-file=.env.local scripts/seed-supabase.ts",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "eval": "node scripts/eval.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@electric-sql/pglite-pgvector": "^0.2.0",
+    "@huggingface/transformers": "^4.4.0",
+    "@supabase/supabase-js": "^2.121.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "marlow-tide-house",
+  "name": "Marlow Tide House",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "price_usd": 210,
+  "highlights": "rooftop bar, river views, tiled courtyard",
+  "description": "A restored merchant's house above the river. Guests gather on the roof terrace at sunset for port and small plates, and the old tram stops outside the door."
+ },
+ {
+  "slug": "casa-verdelha",
+  "name": "Casa Verdelha",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "price_usd": 145,
+  "highlights": "family rooms, kitchenettes, near the aquarium",
+  "description": "Apartment-style rooms with bunk beds and small kitchens. The playground is across the street and the staff lend pushchairs."
+ },
+ {
+  "slug": "hotel-aldeia-branca",
+  "name": "Hotel Aldeia Branca",
+  "city": "Sintra",
+  "country": "Portugal",
+  "price_usd": 260,
+  "highlights": "forest walks, silence, stone fireplaces",
+  "description": "A former convent among mossy trees. There are no televisions, breakfast is taken without music, and most guests come to read and sleep."
+ },
+ {
+  "slug": "the-copper-lantern",
+  "name": "The Copper Lantern",
+  "city": "London",
+  "country": "United Kingdom",
+  "price_usd": 320,
+  "highlights": "theatre district, late supper, cocktail bar",
+  "description": "A narrow townhouse five minutes from the big stages. The kitchen serves until one in the morning for people coming back from a show."
+ },
+ {
+  "slug": "pembridge-row",
+  "name": "Pembridge Row",
+  "city": "London",
+  "country": "United Kingdom",
+  "price_usd": 410,
+  "highlights": "afternoon tea, antiques, garden square",
+  "description": "Panelled drawing rooms, a resident pianist and tea served from silver pots. Rooms look over a locked garden square."
+ },
+ {
+  "slug": "dockyard-nine",
+  "name": "Dockyard Nine",
+  "city": "London",
+  "country": "United Kingdom",
+  "price_usd": 175,
+  "highlights": "desks, fast Wi-Fi, meeting rooms",
+  "description": "Plain, quiet rooms with proper office chairs and strong internet, one stop from the financial district. Check-in takes a minute at a kiosk."
+ },
+ {
+  "slug": "glen-orran-lodge",
+  "name": "Glen Orran Lodge",
+  "city": "Fort William",
+  "country": "United Kingdom",
+  "price_usd": 290,
+  "highlights": "hiking, whisky, open fires",
+  "description": "Muddy boots are welcome. Guides lead day climbs from the door, and the bar keeps two hundred single malts beside a log fire."
+ },
+ {
+  "slug": "maison-perrine",
+  "name": "Maison Perrine",
+  "city": "Paris",
+  "country": "France",
+  "price_usd": 380,
+  "highlights": "courtyard, boutique, Left Bank",
+  "description": "Fourteen rooms around a flowering courtyard. Couples come for anniversaries, and the concierge is known for finding a table for two anywhere."
+ },
+ {
+  "slug": "hotel-du-fournil",
+  "name": "Hotel du Fournil",
+  "city": "Paris",
+  "country": "France",
+  "price_usd": 165,
+  "highlights": "bakery, breakfast, simple rooms",
+  "description": "Rooms above a working bakery. Warm bread and croissants reach the breakfast table at six, and the smell reaches the stairs earlier."
+ },
+ {
+  "slug": "bastide-aurelle",
+  "name": "Bastide Aurelle",
+  "city": "Gordes",
+  "country": "France",
+  "price_usd": 540,
+  "highlights": "vineyard, pool, lavender",
+  "description": "A stone farmhouse with its own vines. The winemaker pours tastings in the cellar each evening, and the pool faces rows of lavender."
+ },
+ {
+  "slug": "chalet-brevent",
+  "name": "Chalet Brevent",
+  "city": "Chamonix",
+  "country": "France",
+  "price_usd": 430,
+  "highlights": "skiing, sauna, mountain views",
+  "description": "Ski out in the morning and thaw in the sauna after the last lift. A boot room warms everything overnight."
+ },
+ {
+  "slug": "riad-zahra",
+  "name": "Riad Zahra",
+  "city": "Marrakech",
+  "country": "Morocco",
+  "price_usd": 155,
+  "highlights": "hammam, rooftop, medina",
+  "description": "Six rooms around a pool of rose petals in the old town. The steam bath and argan oil massages are the reason people return."
+ },
+ {
+  "slug": "kasbah-tifaou",
+  "name": "Kasbah Tifaou",
+  "city": "Merzouga",
+  "country": "Morocco",
+  "price_usd": 240,
+  "highlights": "desert, camel rides, stargazing",
+  "description": "Canvas suites at the edge of the dunes. There is no town for miles, so the Milky Way is bright and an astronomer visits on clear nights."
+ },
+ {
+  "slug": "palazzo-morosin",
+  "name": "Palazzo Morosin",
+  "city": "Venice",
+  "country": "Italy",
+  "price_usd": 620,
+  "highlights": "canal, frescoes, private boat",
+  "description": "A fifteenth-century palace with painted ceilings. A wooden launch collects guests from the station and glides to the water door."
+ },
+ {
+  "slug": "masseria-fico",
+  "name": "Masseria Fico",
+  "city": "Puglia",
+  "country": "Italy",
+  "price_usd": 280,
+  "highlights": "cooking classes, olive groves, farm",
+  "description": "A whitewashed farm where guests roll orecchiette with the owner's mother, press olive oil in autumn and eat at one long table."
+ },
+ {
+  "slug": "villa-sospiro",
+  "name": "Villa Sospiro",
+  "city": "Amalfi",
+  "country": "Italy",
+  "price_usd": 690,
+  "highlights": "cliffside, honeymoon, sea views",
+  "description": "Balconies hang over the sea. Newlyweds get the end suite with its own plunge pool, and dinner for two is laid on the jetty."
+ },
+ {
+  "slug": "hotel-officina",
+  "name": "Hotel Officina",
+  "city": "Milan",
+  "country": "Italy",
+  "price_usd": 250,
+  "highlights": "design, fashion district, gallery",
+  "description": "A converted tyre factory with pieces by young furniture makers. Everything in the room, from lamp to chair, is for sale."
+ },
+ {
+  "slug": "casa-brisa",
+  "name": "Casa Brisa",
+  "city": "Barcelona",
+  "country": "Spain",
+  "price_usd": 190,
+  "highlights": "beach, bicycles, tapas bar",
+  "description": "Leave your sandals at the door. The sand is one street away, bikes are free and the bar opens onto the promenade."
+ },
+ {
+  "slug": "hotel-letra",
+  "name": "Hotel Letra",
+  "city": "Madrid",
+  "country": "Spain",
+  "price_usd": 170,
+  "highlights": "library, literary quarter, writers",
+  "description": "Four thousand books line the lobby, and every room has a writing desk and a typewriter. Authors read on Thursdays."
+ },
+ {
+  "slug": "finca-oriol",
+  "name": "Finca Oriol",
+  "city": "Mallorca",
+  "country": "Spain",
+  "price_usd": 350,
+  "highlights": "yoga, wellness, vegetarian kitchen",
+  "description": "Dawn yoga under almond trees, plant-based meals from the garden and phones left in a drawer at reception."
+ },
+ {
+  "slug": "haus-lindenhof",
+  "name": "Haus Lindenhof",
+  "city": "Berlin",
+  "country": "Germany",
+  "price_usd": 160,
+  "highlights": "techno, nightlife, record shop",
+  "description": "Breakfast runs until three in the afternoon because the clubs close at dawn. There is a record shop in the lobby and thick curtains upstairs."
+ },
+ {
+  "slug": "berghof-alma",
+  "name": "Berghof Alma",
+  "city": "Garmisch",
+  "country": "Germany",
+  "price_usd": 310,
+  "highlights": "spa, thermal pool, alpine",
+  "description": "Heated outdoor pools steam against the snow. Treatments use mountain hay, and robes are acceptable at lunch."
+ },
+ {
+  "slug": "kanal-14",
+  "name": "Kanal 14",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "price_usd": 275,
+  "highlights": "sustainable, cycling, Nordic food",
+  "description": "Powered by wind, furnished with reclaimed timber and free of single-use plastic. The menu comes from farms within fifty kilometres."
+ },
+ {
+  "slug": "aurora-fjellhus",
+  "name": "Aurora Fjellhus",
+  "city": "Tromso",
+  "country": "Norway",
+  "price_usd": 460,
+  "highlights": "northern lights, glass cabins, dog sledding",
+  "description": "Glass-roofed cabins north of the Arctic Circle. Staff wake you when green light crosses the sky, and huskies wait outside."
+ },
+ {
+  "slug": "burj-safwa",
+  "name": "Burj Safwa",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "price_usd": 720,
+  "highlights": "skyscraper, private beach, butler",
+  "description": "Suites start on the fortieth floor. A butler unpacks your cases, and a lift goes straight down to the private beach."
+ },
+ {
+  "slug": "creek-house",
+  "name": "Creek House",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "price_usd": 180,
+  "highlights": "heritage, souks, budget friendly",
+  "description": "Coral-stone rooms beside the spice market. Wooden boats cross the water for a coin, a long way from the towers."
+ },
+ {
+  "slug": "al-mirqab-court",
+  "name": "Al Mirqab Court",
+  "city": "Doha",
+  "country": "Qatar",
+  "price_usd": 480,
+  "highlights": "museum, calligraphy, fine dining",
+  "description": "A quiet courtyard hotel facing the museum of Islamic art, with a tasting menu by a chef from Beirut."
+ },
+ {
+  "slug": "haveli-suryagarh",
+  "name": "Haveli Suryagarh",
+  "city": "Jaipur",
+  "country": "India",
+  "price_usd": 230,
+  "highlights": "palace, painted murals, courtyard dinners",
+  "description": "A merchant's mansion with mirrored halls and hand-painted walls. Folk musicians play during dinner in the courtyard."
+ },
+ {
+  "slug": "backwater-neela",
+  "name": "Backwater Neela",
+  "city": "Alleppey",
+  "country": "India",
+  "price_usd": 195,
+  "highlights": "houseboat, Ayurveda, coconut groves",
+  "description": "Rooms that float. The boat drifts past rice fields while a doctor plans oil treatments and a cook grills the morning's catch."
+ },
+ {
+  "slug": "tea-ridge-bungalow",
+  "name": "Tea Ridge Bungalow",
+  "city": "Munnar",
+  "country": "India",
+  "price_usd": 120,
+  "highlights": "tea estate, misty hills, birdwatching",
+  "description": "A planter's bungalow above the clouds. Walk the picking rows with the manager, then watch hornbills from the veranda."
+ },
+ {
+  "slug": "monsoon-works",
+  "name": "Monsoon Works",
+  "city": "Mumbai",
+  "country": "India",
+  "price_usd": 150,
+  "highlights": "business, airport, soundproof rooms",
+  "description": "Eight minutes from the terminal, with soundproof rooms, day rates for long layovers and a car to the gate at any hour."
+ },
+ {
+  "slug": "ryokan-hisui",
+  "name": "Ryokan Hisui",
+  "city": "Kyoto",
+  "country": "Japan",
+  "price_usd": 520,
+  "highlights": "onsen, tatami, kaiseki",
+  "description": "Sleep on futons over woven straw floors, bathe in hot spring water and eat eleven small seasonal courses in your room."
+ },
+ {
+  "slug": "hotel-pixel",
+  "name": "Hotel Pixel",
+  "city": "Tokyo",
+  "country": "Japan",
+  "price_usd": 140,
+  "highlights": "arcade, small rooms, anime district",
+  "description": "Compact rooms with retro consoles above a two-floor arcade. The vending machines sell curry and capsule toys."
+ },
+ {
+  "slug": "pulau-senja",
+  "name": "Pulau Senja",
+  "city": "Lombok",
+  "country": "Indonesia",
+  "price_usd": 370,
+  "highlights": "snorkelling, overwater villas, coral reef",
+  "description": "Climb down your own ladder into warm, clear water full of turtles. The dive school takes complete beginners."
+ },
+ {
+  "slug": "hutan-house",
+  "name": "Hutan House",
+  "city": "Ubud",
+  "country": "Indonesia",
+  "price_usd": 220,
+  "highlights": "jungle, infinity pool, art classes",
+  "description": "Villas on a river gorge where monkeys pass through at breakfast. A painter teaches batik in the open pavilion."
+ },
+ {
+  "slug": "table-bay-station",
+  "name": "Table Bay Station",
+  "city": "Cape Town",
+  "country": "South Africa",
+  "price_usd": 205,
+  "highlights": "pet friendly, garden, mountain",
+  "description": "Dogs get a bed, a bowl and a walking map. The lawn runs towards the foot of the mountain."
+ },
+ {
+  "slug": "mara-thornhill",
+  "name": "Mara Thornhill",
+  "city": "Maasai Mara",
+  "country": "Kenya",
+  "price_usd": 850,
+  "highlights": "safari, wildlife, game drives",
+  "description": "Lions call at night beyond the canvas. Guides leave before sunrise to find the herds, and breakfast is cooked in the bush."
+ },
+ {
+  "slug": "hudson-foundry",
+  "name": "Hudson Foundry",
+  "city": "New York",
+  "country": "United States",
+  "price_usd": 340,
+  "highlights": "jazz, loft rooms, music venue",
+  "description": "A basement club books a new quartet each night. Loft rooms upstairs keep the iron columns and tall windows."
+ },
+ {
+  "slug": "the-aldergate",
+  "name": "The Aldergate",
+  "city": "New York",
+  "country": "United States",
+  "price_usd": 590,
+  "highlights": "Central Park, family suites, kids club",
+  "description": "Two-bedroom suites facing the park, a supervised playroom and a chef who will cut the crusts off."
+ },
+ {
+  "slug": "mesa-quieta",
+  "name": "Mesa Quieta",
+  "city": "Sedona",
+  "country": "United States",
+  "price_usd": 400,
+  "highlights": "red rocks, adults only, meditation",
+  "description": "No children, no lobby music, no clocks. Silent walks start at first light among the red rocks."
+ }
+]
