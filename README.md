@@ -8,6 +8,8 @@ Describe the stay you want ("bring my dog", "somewhere romantic by the ocean") a
 
 The 40 hotels are invented sample data.
 
+**Live demo:** https://hotel-finder-7vf3.onrender.com (free hosting, so the first visit can take about a minute)
+
 ## Run it
 Needs Node.js 22.18 or newer. No account is needed: without Supabase keys it uses a built-in local database.
 
@@ -29,8 +31,10 @@ Needs Node.js 22.18 or newer. No account is needed: without Supabase keys it use
 The test is small, and the searches were written by the author of the listings, so results for real visitors would probably be lower. Adding keywords made no difference here.
 
 ## Use Supabase
+`.env.production` points the live site at its own Supabase project, with a public, read-only key. To use yours:
+
 1. Create a project at supabase.com, open the SQL editor and run `supabase/migrations/001_hotels.sql`.
 2. Copy `.env.example` to `.env.local` and fill in the URL, publishable key and secret key.
-3. Run `npm run seed`, then `npm run dev`.
+3. Run `npm run seed`, then `npm run dev`. For a live site, put your own URL and publishable key in `.env.production`.
 
 Row-level security lets visitors read hotels and nothing else.
