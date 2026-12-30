@@ -14,3 +14,4 @@ jobs:
       - run: npm test
       - run: npm run eval
       - run: npm run build
+        env: { SUPABASE_URL: "", SUPABASE_PUBLISHABLE_KEY: "" } # use the local database

@@ -1,7 +1,7 @@
 import type { Hotel } from "./types.ts";
 
 export const SITE_NAME = "Hotel Finder";
-export const siteUrl = () => (process.env.SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+export const siteUrl = () => (process.env.SITE_URL || process.env.RENDER_EXTERNAL_URL || "http://localhost:3000").replace(/\/$/, "");
 export const citySlug = (city: string) => city.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
 /** Structured data that tells search engines this page describes a hotel. */
